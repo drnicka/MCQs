@@ -15,8 +15,14 @@ A Streamlit-based MCQ curation tool for course development. Pre-generates multip
 ### 1. Clone and Install
 
 ```bash
-git clone https://github.com/your-username/geo-mcq-bank.git
-cd geo-mcq-bank
+# Option A: via gh (recommended)
+gh repo clone drnicka/MCQs
+cd MCQs
+
+# Option B: plain git
+# git clone https://github.com/drnicka/MCQs.git
+# cd MCQs
+
 python -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
 pip install -r requirements.txt
